@@ -1,0 +1,87 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Domain Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: purple;
+            color: white;
+            padding: 15px;
+        }
+
+        .form {
+            background-color: white;
+            width: 350px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Domain Name Registration</h1>
+
+    <div class="form">
+
+        <h2>Register Your Domain</h2>
+
+        <form onsubmit="registerDomain(event)">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <input type="text" placeholder="Enter Domain Name" required>
+
+            <select required>
+                <option value="">Select Extension</option>
+                <option>.com</option>
+                <option>.in</option>
+                <option>.org</option>
+                <option>.net</option>
+            </select>
+
+            <input type="text" placeholder="Mobile Number" required>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+
+    </div>
+
+    <script>
+        function registerDomain(event) {
+            event.preventDefault();
+
+            alert("Thank you! Your domain registration request has been submitted.");
+        }
+    </script>
+
+</body>
+</html>
+```
